@@ -1,2 +1,1 @@
-print("I ignored it for three weeks, then tried to fix our relationship with a full pitcher of water.")
-
+print("I died trying to reach the watering can you so thoughtfully left beside me.")
